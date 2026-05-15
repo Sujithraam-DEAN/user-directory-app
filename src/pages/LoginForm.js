@@ -32,7 +32,7 @@ const LoginForm = () => {
 
   return (
     <div style={{ textAlign: "center", marginTop: "50px" }}>
-      <h1>Login to NextWave Project</h1>
+      <h1>Login to NxtWave Project</h1>
       <form onSubmit={submitForm}>
         <label htmlFor="user">USERNAME</label>
         <br />
